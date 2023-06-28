@@ -9,7 +9,7 @@ Vueuse에서 제공하는 vue3용 geolocation을 사용하기로 함
 ```
 $ npm i @vueuse/core
 ```
-# example
+# Example
 ```
 <template>
   <div class="hello">
