@@ -30,3 +30,8 @@ $ npm i vue-chartjs chart.js
 
 2. 하늘 상태
     - 하늘 상태의 경우, 온도와 꽤나 관련이 있을 거라 판단, 넘어오는 코드값을 기준으로 온도 chart에 같이 보여주는 것이 좋아보임
+
+3. 강수량
+    - 강수량의 경우, line chart 보단 bar chart를 사용해서 그리는 것이 좋아보임. 다만, 하늘 상태를 나타내는 것과는 달리, 온도 chart와 다른 chart에 보여주는 것이 현재로썬 최선인 것 같음. 모두 같은 chart에 보여주면 좌측에 있는 값을 어떤 걸로 설정해야 하는지 감이 잡히지 않기 때문. 
+<img width="597" alt="image" src="https://github.com/Minjae-vincent/teruterubozu/assets/74089849/83e730c7-c7e4-4c4c-b2a9-f0206d54ee50">
+
