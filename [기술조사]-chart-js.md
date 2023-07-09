@@ -13,3 +13,4 @@ $ npm install chart.js
 //vue3에서 사용하기 위한 module 또한 install
 $ npm i vue-chartjs chart.js
 ```
+>**REF**: https://vue-chartjs.org/guide/#installation
