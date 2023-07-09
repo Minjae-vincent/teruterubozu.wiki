@@ -27,3 +27,6 @@ $ npm i vue-chartjs chart.js
 1. 온도
     - 온도의 경우, 일종의 시계열 데이터라 생각될 수 있는 데이터이기 때문에 line chart를 사용하는 것이 좋아보임
 <img width="588" alt="image" src="https://github.com/Minjae-vincent/teruterubozu/assets/74089849/c4d15433-d4ad-4ccd-8455-78ea265615ed">
+
+2. 하늘 상태
+    - 하늘 상태의 경우, 온도와 꽤나 관련이 있을 거라 판단, 넘어오는 코드값을 기준으로 온도 chart에 같이 보여주는 것이 좋아보임
