@@ -14,3 +14,15 @@ $ npm install chart.js
 $ npm i vue-chartjs chart.js
 ```
 >**REF**: https://vue-chartjs.org/guide/#installation
+
+지금 화면 상에 보여줘야 하는 데이터는 아래 세 가지와 같음
+- 온도 ex) 22, 25
+- 하늘 상태 ex) 흐림, 구름 많음
+- 강수량 ex) 1, 21
+
+해당 세 가지의 데이터를 보여주기 위한 최적의 chart를 선정해야하는 상황
+
+# Chart forms to be used
+
+1. 온도
+    - 온도의 경우, 일종의 시계열 데이터라 생각될 수 있는 데이터이기 때문에 line chart를 사용하는 것이 좋아보임
